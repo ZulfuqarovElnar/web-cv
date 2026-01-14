@@ -8,7 +8,7 @@ export default function Hero() {
     useEffect(() => {
         const timer = setTimeout(() => setIsVisible(true), 400);
         return () => clearTimeout(timer);
-    }, []);
+    }, []); 
 
     return (
         <section id="hero" className="relative h-screen w-full overflow-hidden bg-transparent flex flex-col justify-center">
